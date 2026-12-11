@@ -1,6 +1,21 @@
 
-.env
-.venv/
+# Python virtual environments
+genai_env/
 venv/
+env/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Environment variables
+.env
+
+# Model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
